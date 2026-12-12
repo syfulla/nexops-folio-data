@@ -1,0 +1,28 @@
+#!/bin/sh
+set -e
+
+staged_files=$(git diff --cached --name-only)
+
+ts_staged=$(echo "$staged_files" | grep -E '^src/(portfolio|types)\.ts$' || true)
+json_staged=$(echo "$staged_files" | grep -E '^generated/portfolio\.json$' || true)
+
+if [ -n "$json_staged" ] && [ -z "$ts_staged" ]; then
+  echo "Error: Do not edit generated/portfolio.json directly."
+  echo "Edit src/portfolio.ts instead; generated/portfolio.json is auto-generated on commit."
+  exit 1
+fi
+
+if [ -n "$ts_staged" ]; then
+  if [ -d "node_modules" ]; then
+    echo "Running typecheck and lint..."
+    npm run typecheck
+    npm run lint
+  else
+    echo "Warning: node_modules not found; run 'npm install' to enable typecheck and lint."
+  fi
+
+  echo "Generating generated/portfolio.json from src/portfolio.ts..."
+  npm run generate
+  git add generated/portfolio.json
+  echo "generated/portfolio.json updated and staged."
+fi
