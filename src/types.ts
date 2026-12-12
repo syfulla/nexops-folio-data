@@ -32,6 +32,10 @@ export interface ExperienceItem {
   role: string;
   organization: string;
   period: string;
+  /** Optional YYYY-MM start date used to auto-calculate total work experience. */
+  startDate?: string;
+  /** Optional YYYY-MM end date (or "Present") used to auto-calculate total work experience. */
+  endDate?: string;
   location?: string;
   summary: string;
   highlights?: string[];
@@ -79,6 +83,8 @@ export interface PortfolioConfig {
   hero: {
     greeting: string;
     name: string;
+    /** Optional preferred name or nickname, rendered as "(goes by ...)". */
+    preferredName?: string;
     role: string;
     tagline: string;
     availability?: {

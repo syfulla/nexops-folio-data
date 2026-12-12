@@ -63,11 +63,7 @@ npm install
 In your `nexops-folio` app environment (`.env.local` or hosting provider):
 
 ```env
-CONTENT_REPO_OWNER=syfulla
-CONTENT_REPO_NAME=nexops-folio-data
-CONTENT_REPO_BRANCH=main
-CONTENT_CONFIG_PATH=generated/portfolio.json
-CONTENT_BLOG_DIR=blog
+CONTENT_REPO=syfulla/nexops-folio-data
 REVALIDATE_SECRET=your-random-secret
 ```
 
