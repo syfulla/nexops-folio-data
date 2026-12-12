@@ -10,7 +10,7 @@ export const portfolioConfig: PortfolioConfig = {
     description:
       "Minimal, configurable developer portfolio built with Next.js, TypeScript, and Tailwind CSS.",
     brandText: "nexops.dev",
-    authorName: "Alex Rivera",
+    authorName: "Shaik Syfulla",
     footerText: "Built with Next.js & configurable via config/portfolio.ts",
   },
   theme: {
@@ -36,7 +36,8 @@ export const portfolioConfig: PortfolioConfig = {
   ],
   hero: {
     greeting: "Hi, I'm",
-    name: "Alex Rivera",
+    name: "Shaik Syfulla",
+    preferredName: "Syf",
     role: "Full-Stack & Platform Engineer",
     tagline:
       "I design reliable cloud infrastructure, developer tooling, and fast, accessible web applications.",
@@ -70,37 +71,32 @@ export const portfolioConfig: PortfolioConfig = {
     items: [
       {
         type: "work",
-        role: "Senior Platform Engineer",
-        organization: "CloudScale Systems",
-        period: "2024 — Present",
-        location: "Remote",
+        role: "Senior Software Engineer",
+        organization: "Ford Motors",
+        period: "Apr 2024 — Present",
+        startDate: "2024-04",
+        location: "Chennai, India",
         summary:
-          "Leading internal developer platform initiatives, Kubernetes deployment pipelines, and Next.js observability portals.",
-        highlights: [
-          "Reduced average service deploy time from 18 minutes to under 4 minutes.",
-          "Built a self-service environment provisioning portal used by 60+ engineers.",
-        ],
+          "Building scalable software systems, platform tooling, and modern web applications.",
       },
       {
         type: "work",
-        role: "Full-Stack Software Engineer",
-        organization: "Orbit Labs",
-        period: "2021 — 2024",
-        location: "San Francisco, CA",
+        role: "Software Engineer",
+        organization: "LatentView Analytics",
+        period: "Jul 2021 — Aug 2024",
+        startDate: "2021-07",
+        endDate: "2024-08",
+        location: "Chennai, India",
         summary:
-          "Developed customer-facing analytics dashboards and TypeScript APIs backed by PostgreSQL and Redis.",
-        highlights: [
-          "Migrated core dashboard to App Router, improving LCP by 38%.",
-          "Implemented end-to-end typed API contracts and automated preview environments.",
-        ],
+          "Developed data-driven analytics applications, APIs, and frontend interfaces.",
       },
       {
         type: "education",
-        role: "B.S. in Computer Science",
-        organization: "State University of Technology",
-        period: "2017 — 2021",
-        summary:
-          "Focused on distributed systems, operating systems, and human-computer interaction.",
+        role: "Bachelor of Technology in Mechanical Engineering",
+        organization: "Bharath Institute of Higher Education and Research",
+        period: "May 2021",
+        location: "Chennai, Tamil Nadu",
+        summary: "Graduated with an 8.0 GPA.",
       },
     ],
   },
@@ -150,15 +146,22 @@ export const portfolioConfig: PortfolioConfig = {
     categories: [
       {
         name: "Frontend",
-        items: ["TypeScript", "React", "Next.js", "Tailwind CSS", "HTML/CSS"],
+        items: [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Next.js",
+          "Tailwind CSS",
+          "HTML/CSS",
+        ],
       },
       {
         name: "Backend & Data",
-        items: ["Node.js", "Go", "PostgreSQL", "Redis", "REST & GraphQL"],
+        items: ["Node.js", "PostgreSQL", "Redis", "REST & GraphQL"],
       },
       {
         name: "Infrastructure & Ops",
-        items: ["Docker", "Kubernetes", "Terraform", "GitHub Actions", "Linux"],
+        items: ["Docker", "Kubernetes", "Nginx", "GitHub Actions", "Linux"],
       },
     ],
   },
@@ -182,7 +185,7 @@ export const portfolioConfig: PortfolioConfig = {
       {
         platform: "linkedin",
         label: "LinkedIn",
-        href: "https://linkedin.com",
+        href: "https://www.linkedin.com/in/shaik-syfulla-8430521b8/",
       },
       {
         platform: "email",
