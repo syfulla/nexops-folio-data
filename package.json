@@ -1,0 +1,17 @@
+{
+  "name": "nexops-folio-data",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node -e \"import('./src/portfolio.ts').then(async m => { const fs = await import('node:fs'); fs.mkdirSync('generated', { recursive: true }); fs.writeFileSync('generated/portfolio.json', JSON.stringify(m.portfolioConfig, null, 2) + '\\n'); })\"",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "prepare": "git config core.hooksPath .githooks"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}
